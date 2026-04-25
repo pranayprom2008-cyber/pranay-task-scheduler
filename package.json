@@ -1,0 +1,10 @@
+{
+  "name": "pranay-task-scheduler",
+  "version": "1.0.0",
+  "description": "Pranay Task Scheduler - Smart task management with AI-powered scheduling",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "install-backend": "cd backend && npm install"
+  }
+}
